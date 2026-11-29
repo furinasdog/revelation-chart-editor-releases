@@ -1,5 +1,9 @@
 # 更好的制谱器 Hub
 
+> **更好的制谱器项目退役公告**
+>
+> 由于作者工作繁忙，暂无精力继续维护，更好的制谱器及 Hub 自 2026 年 11 月 29 日起暂停维护和更新。后续有条件时可能重启，恢复时间待定。感谢大家一直以来的使用、反馈与支持。
+
 Windows x64 版本管理器。下载安装 Hub 后，可在「版本库」安装和启动制谱器。Hub 支持签名更新和离线启动。[下载 Hub v1.6.1](https://github.com/furinasdog/revelation-chart-editor-releases/releases/download/hub-v1.6.1/Revelation-Hub-v1.6.1-x64.msi) · [Hub 源码与构建说明](更好的制谱器Hub/README.md)
 
 ## 制谱器 v1.5.0 正式版
